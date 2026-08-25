@@ -1,3 +1,5 @@
+
+
 # Rental Agency System
 
 # Abstract
@@ -27,7 +29,7 @@ This table will store the information of all the owner who owned a house or an a
  - For Sale House and Apartment:
   This table will store the information of all the houses and apartments that are for sale. Primary Key: Apartment_ID
  - For Rent House and Apartment:
-  This table will store the information of all the houses and apartments that are for sale. Primary Key: Apartment_ID
+  This table will store the information of all the houses and apartments that are for rent. Primary Key: Apartment_ID
  - Rented House and Apartment:
   This table will store the information of all the houses and apartments that are rented. Primary Key: None
   
